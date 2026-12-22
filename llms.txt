@@ -1,10 +1,13 @@
 # Mori Ink Hamm
 
-> Tattoo- und Piercing-Studio in Hamm (Ahlener Straße 96, 59073 Hamm). Tattoo Artist Tolga Altunkaya sticht Fineline, Blackwork, Cover-ups und individuelle Designs; Piercerin Ela (rebEla Piercing) bietet Piercings mit Beratung zu Platzierung, Schmuck und Heilung. Geöffnet Mo–Sa 10:00–18:00, Termine nach Vereinbarung. Für Hamm, Ahlen und Umgebung.
+> Tattoo- und Piercing-Studio in Hamm-Heessen (Ahlener Straße 96, 59073 Hamm). Tattoo Artist Tolga Altunkaya sticht Fineline, Blackwork, Cover-ups und individuelle Designs; Piercerin Ela (rebEla Piercing) bietet Piercings mit Beratung zu Platzierung, Schmuck und Heilung. Geöffnet Mo–Sa 10:00–18:00, Termine nach Vereinbarung. Für Hamm, Ahlen, Werl, Bönen, Unna und Umgebung.
 
 ## Studio
 
 - [Startseite](https://mori-ink.de/): Über Tolga, Galerie, Piercing, Team und Terminbuchung
+- [Fineline Tattoo Hamm](https://mori-ink.de/fineline-tattoo-hamm.html): feine Linien, Schrift und minimalistische Motive
+- [Blackwork Tattoo Hamm](https://mori-ink.de/blackwork-tattoo-hamm.html): kräftiges Schwarz, Ornamente, grafische und nordische Motive
+- [Cover-up Tattoo Hamm](https://mori-ink.de/cover-up-tattoo-hamm.html): alte Tattoos überdecken, ehrliche Einschätzung vorab
 - [Termin buchen](https://morii-ink-studio.vercel.app/buchen): Online-Terminbuchung bei Tolga, Ela oder Lou
 - [Instagram @mori.ink.hamm](https://www.instagram.com/mori.ink.hamm): aktuelle Arbeiten
 
