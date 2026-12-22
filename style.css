@@ -813,3 +813,40 @@ p:last-child { margin-bottom: 0; }
 }
 .legal-page p { color: var(--text-2); }
 .legal-page a { color: var(--text); }
+
+/* --- 15. STIL-SEITEN (Fineline, Blackwork, Cover-up) -------------------- */
+
+/* Kopfbereich der Unterseiten: nicht bildschirmfüllend wie die Startseite */
+.hero--page {
+  min-height: auto;
+  padding-block: calc(var(--header-h) + var(--s-5)) var(--s-5);
+}
+
+.crumbs {
+  color: var(--text-2);
+  font-size: 0.85rem;
+}
+.crumbs a { color: var(--text-2); }
+.crumbs a:hover { color: var(--gold); }
+
+.stack > h2 { font-size: clamp(1.25rem, 3.4vw, 1.7rem); color: var(--gold); }
+.stack > h2:not(:first-child) { margin-top: var(--s-4); }
+
+.checkliste,
+.schritte {
+  margin: 0;
+  padding-left: 1.3em;
+  color: var(--text-2);
+}
+.checkliste li,
+.schritte li { margin-top: var(--s-1); }
+.checkliste li::marker { color: var(--gold); }
+.schritte li::marker { color: var(--gold); font-weight: 700; }
+.schritte strong { color: var(--text); margin-right: 0.35em; }
+
+.gallery--zwei { max-width: 760px; margin-inline: auto; }
+
+.booking--eins { max-width: 420px; }
+
+/* Startseite: Karten der Tattoo-Stile */
+.stile-karte h3 a { color: inherit; text-decoration: none; }
